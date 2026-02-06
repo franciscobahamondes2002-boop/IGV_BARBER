@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGV BARBER | Reservas</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0f0f0f, #000);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .header {
+      background: linear-gradient(180deg, #000, #111);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    }
+
+    .logo {
+      background: #000;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .logo h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: 6px;
+    }
+
+    .logo span {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      letter-spacing: 4px;
+      color: #aaa;
+    }
+
+    .studio {
+      padding: 18px 20px;
+      background: #111;
+    }
+
+    .studio h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .section {
+      background: #111;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .section summary {
+      list-style: none;
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #0e0e0e;
+    }
+
+    .section summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .section summary::after {
+      content: '›';
+      font-size: 1.4rem;
+      transform: rotate(90deg);
+      transition: transform 0.3s ease;
+      color: #777;
+    }
+
+    details[open] summary::after {
+      transform: rotate(-90deg);
+    }
+
+    .service {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.9rem;
+    }
+
+    .price {
+      color: #ffd700;
+      font-weight: 600;
+    }
+
+    .cta {
+      margin-top: 20px;
+      padding: 18px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ffd700, #ffae00);
+      color: #000;
+      font-weight: 800;
+      text-align: center;
+      letter-spacing: 2px;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(255,215,0,0.4);
+    }
+
+    .cta:hover {
+      filter: brightness(1.1);
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.7rem;
+      color: #777;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+
+    <div class="header">
+      <div class="logo">
+        <h1>IGV</h1>
+        <span>BARBERÍA</span>
+      </div>
+      <div class="studio">
+        <h2>IGV Barber Studio</h2>
+      </div>
+    </div>
+
+    <details class="section" open>
+      <summary>Cabello</summary>
+      <div class="service"><span>Corte de cabello</span><span class="price">$10.000</span></div>
+      <div class="service"><span>Platinado Visos</span><span class="price">$50.000</span></div>
+      <div class="service"><span>Platinado Global</span><span class="price">$65.000</span></div>
+    </details>
+
+    <details class="section">
+      <summary>Barba</summary>
+      <div class="service"><span>Corte + Barba</span><span class="price">$15.000</span></div>
+    </details>
+
+    <div
+      class="cta"
+      onclick="window.open('https://wa.me/+56927349324','_blank')"
+    >
+      Reservar ahora
+    </div>
+
+    <footer>
+      © 2026 IGV BARBER
+    </footer>
+
+  </div>
+</body>
+</html>
